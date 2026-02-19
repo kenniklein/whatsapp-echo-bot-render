@@ -1,0 +1,6 @@
+{
+  "name": "whatsapp-echo-bot-render",
+  "version": "1.0.0",
+  "description": "WhatsApp Webhook Test - Meta Official Tutorial",
+  "main": "app.js"
+}
